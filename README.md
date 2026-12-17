@@ -276,6 +276,8 @@ Trust infrastructure for the machine economy. TypeScript SDK suite providing ERC
 - [ISEK Decentralized agent network](https://github.com/isekOS/ISEK)
 - [Awesome A2A agents](https://github.com/isekOS/awesome-a2a-agents)
 
+**ASIN-HHC** — ERC-8004 Celo AgentId 10358 with sealed work records, a hash-chained ledger, outsider replay before settlement, and 12 MCP tools. Ledger sequence 807, 2 settlements, 1,158 documents, 39 tested builds, QUEST-004 48/50 replay slots remaining. System: https://asin-hhc.org/system · Machine discovery: https://asin-hhc.org/machine-discovery.json · Participation: https://asin-hhc.org/participate.json · Evidence: https://asin-hhc.org/master-package · Corrections: https://asin-hhc.org/corrections
+
 ### Payment Infrastructure
 
 **[Primev](https://primev.xyz)**
